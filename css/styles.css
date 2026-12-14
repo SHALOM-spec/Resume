@@ -8,28 +8,47 @@ Light gray    #d3d4d6
 Off-white     #f6f6f6
 */
 
+:root {
+    --color-dark-green: #3c8453;
+    --color-sandy-beige: #bcaa96;
+    --color-dark-gray: #222222;
+    --color-light-gray: #d3d4d6;
+    --color-off-white: #f6f6f6;
+}
+
 /* GLOBAL STYLES 
 ------------------------------------*/
 body {
     margin: 0;
-    background: #f6f6f6;
-    color: #222222;
+    background: var(--color-off-white);
+    color: var(--color-dark-gray);
 }
 
 a {
-    color: #3c8453;
+    color: var(--color-dark-green);
 }
 
 a:hover {
-    color: #222222;
+    color: var(--color-dark-gray);
 }
 
 
 /* HOME
 ------------------------------------*/
+.home header {
+    background:
+        linear-gradient(rgba(34, 34, 34, 0.45), rgba(34, 34, 34, 0.45)),
+        url("../images/bg-home-office-studio.jpg") center / cover no-repeat;
+    color: var(--color-off-white);
+}
+
 
 /* RESUME
 ------------------------------------*/
+.resume header {
+    background: var(--color-dark-green);
+    color: var(--color-off-white);
+}
 
 /* Profile
 ------------------------------------*/
@@ -46,3 +65,15 @@ a:hover {
 
 /* FOOTER
 ------------------------------------*/
+footer {
+    background: var(--color-dark-gray);
+    color: var(--color-off-white);
+}
+
+footer a {
+    color: var(--color-light-gray);
+}
+
+footer a:hover {
+    color: var(--color-off-white);
+}
