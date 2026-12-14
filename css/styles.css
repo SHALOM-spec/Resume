@@ -18,10 +18,22 @@ Off-white     #f6f6f6
 
 /* GLOBAL STYLES 
 ------------------------------------*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     background: var(--color-off-white);
     color: var(--color-dark-gray);
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
 }
 
 a {
@@ -32,32 +44,114 @@ a:hover {
     color: var(--color-dark-gray);
 }
 
+img {
+    max-width: 100%;
+}
+
 
 /* HOME
 ------------------------------------*/
 .home header {
+    padding: 120px 24px;
     background:
         linear-gradient(rgba(34, 34, 34, 0.45), rgba(34, 34, 34, 0.45)),
         url("../images/bg-home-office-studio.jpg") center / cover no-repeat;
     color: var(--color-off-white);
 }
 
+.home main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.home main p {
+    margin: 0 0 20px;
+}
+
 
 /* RESUME
 ------------------------------------*/
 .resume header {
+    padding: 48px 24px;
     background: var(--color-dark-green);
     color: var(--color-off-white);
 }
 
+.resume main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.resume main > section {
+    margin-bottom: 40px;
+}
+
+.resume main > section > h2 {
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--color-sandy-beige);
+}
+
 /* Profile
 ------------------------------------*/
+.resume main > section:first-child > a {
+    display: inline-block;
+    margin-top: 8px;
+}
 
 /* Projects
 ------------------------------------*/
+.resume main > section:nth-child(2) > section {
+    margin: 28px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--color-light-gray);
+}
+
+.resume main > section:nth-child(2) > section:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.resume main > section:nth-child(2) img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin-bottom: 16px;
+}
+
+.resume main > section:nth-child(2) h3 {
+    margin-bottom: 8px;
+}
+
+.resume main > section:nth-child(2) p {
+    margin-top: 0;
+}
+
+.resume main > section:nth-child(2) a {
+    display: inline-block;
+    margin: 0 12px 4px 0;
+}
 
 /* Work Experience
 ------------------------------------*/
+.resume main > section:nth-child(3) > section,
+.resume main > section:nth-child(4) > section {
+    margin: 24px 0;
+}
+
+.resume main > section > section h3 {
+    margin-bottom: 8px;
+}
+
+.resume main > section > section p {
+    margin: 6px 0;
+}
+
+.resume main > section > section ul {
+    padding-left: 24px;
+}
 
 /* Education
 ------------------------------------*/
@@ -66,8 +160,13 @@ a:hover {
 /* FOOTER
 ------------------------------------*/
 footer {
+    padding: 28px 24px;
     background: var(--color-dark-gray);
     color: var(--color-off-white);
+}
+
+footer p {
+    margin: 0 0 16px;
 }
 
 footer a {
@@ -76,4 +175,21 @@ footer a {
 
 footer a:hover {
     color: var(--color-off-white);
+}
+
+footer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer li {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+footer li img {
+    display: block;
+    width: 32px;
+    height: 32px;
 }
