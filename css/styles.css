@@ -28,12 +28,31 @@ body {
     margin: 0;
     background: var(--color-off-white);
     color: var(--color-dark-gray);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    line-height: 1.6;
 }
 
 h1,
 h2,
 h3 {
     margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.25rem;
 }
 
 a {
@@ -62,6 +81,15 @@ img {
         linear-gradient(rgba(34, 34, 34, 0.45), rgba(34, 34, 34, 0.45)),
         url("../images/bg-home-office-studio.jpg") center / cover no-repeat;
     color: var(--color-off-white);
+    text-align: center;
+}
+
+.home header h2,
+.resume header h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
 }
 
 .home main {
@@ -86,6 +114,7 @@ img {
     padding: 48px 24px;
     background: var(--color-dark-green);
     color: var(--color-off-white);
+    text-align: center;
 }
 
 .resume main {
@@ -101,6 +130,9 @@ img {
 .resume main > section > h2 {
     padding-bottom: 8px;
     border-bottom: 2px solid var(--color-sandy-beige);
+    font-size: 1.5rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
 }
 
 /* Profile
@@ -178,6 +210,7 @@ img {
 
 .resume main > section > section h3 {
     margin-bottom: 8px;
+    font-size: 1.25rem;
 }
 
 .resume main > section > section p {
@@ -198,6 +231,7 @@ footer {
     padding: 28px 24px;
     background: var(--color-dark-gray);
     color: var(--color-off-white);
+    text-align: center;
 }
 
 footer p {
