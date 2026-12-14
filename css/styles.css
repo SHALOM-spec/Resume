@@ -52,6 +52,11 @@ img {
 /* HOME
 ------------------------------------*/
 .home header {
+    display: flex;
+    min-height: 320px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     padding: 120px 24px;
     background:
         linear-gradient(rgba(34, 34, 34, 0.45), rgba(34, 34, 34, 0.45)),
@@ -73,6 +78,11 @@ img {
 /* RESUME
 ------------------------------------*/
 .resume header {
+    display: flex;
+    min-height: 160px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     padding: 48px 24px;
     background: var(--color-dark-green);
     color: var(--color-off-white);
@@ -102,8 +112,19 @@ img {
 
 /* Projects
 ------------------------------------*/
+.resume main > section:nth-child(2) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 24px;
+}
+
+.resume main > section:nth-child(2) > h2,
+.resume main > section:nth-child(2) > p {
+    grid-column: 1 / -1;
+}
+
 .resume main > section:nth-child(2) > section {
-    margin: 28px 0;
+    margin: 0;
     padding-bottom: 24px;
     border-bottom: 1px solid var(--color-light-gray);
 }
@@ -136,9 +157,23 @@ img {
 
 /* Work Experience
 ------------------------------------*/
+.resume main > section:nth-child(3),
+.resume main > section:nth-child(4) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 32px;
+}
+
+.resume main > section:nth-child(3) > h2,
+.resume main > section:nth-child(3) > p,
+.resume main > section:nth-child(4) > h2 {
+    flex-basis: 100%;
+}
+
 .resume main > section:nth-child(3) > section,
 .resume main > section:nth-child(4) > section {
-    margin: 24px 0;
+    flex: 1 1 280px;
+    margin: 0;
 }
 
 .resume main > section > section h3 {
@@ -178,14 +213,17 @@ footer a:hover {
 }
 
 footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
 footer li {
-    display: inline-block;
-    margin: 0 8px;
+    display: flex;
 }
 
 footer li img {
