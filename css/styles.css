@@ -265,3 +265,68 @@ footer li img {
     width: 32px;
     height: 32px;
 }
+
+@media (max-width: 48rem) {
+    .home header {
+        min-height: 16rem;
+        padding: 4rem 1.5rem;
+    }
+
+    .resume header {
+        min-height: 9rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .home main,
+    .resume main {
+        padding: 2rem 1.5rem;
+    }
+
+    .resume main > section:nth-child(2) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .resume main > section:nth-child(3) > section,
+    .resume main > section:nth-child(4) > section {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 32rem) {
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.125rem;
+    }
+
+    .home header {
+        padding: 3rem 1rem;
+    }
+
+    .resume header {
+        padding: 2.5rem 1rem;
+    }
+
+    .home main,
+    .resume main {
+        padding: 1.5rem 1rem;
+    }
+
+    .resume main > section > h2 {
+        font-size: 1.25rem;
+    }
+
+    footer {
+        padding: 1.5rem 1rem;
+    }
+
+    footer ul {
+        gap: 12px;
+    }
+}
