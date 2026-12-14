@@ -11,13 +11,22 @@ Off-white     #f6f6f6
 /* GLOBAL STYLES 
 ------------------------------------*/
 body {
-    background: #f6f6f6; 
+    margin: 0;
+    background: #f6f6f6;
+    color: #222222;
+}
+
+a {
+    color: #3c8453;
+}
+
+a:hover {
+    color: #222222;
 }
 
 
 /* HOME
 ------------------------------------*/
-
 
 /* RESUME
 ------------------------------------*/
